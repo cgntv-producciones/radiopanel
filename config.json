@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "radio": {
+    "name": "Voz y Eco Radio",
+    "slogan": "Tu voz y tu Radio",
+    "origin": "Desde Salto, Uruguay, para el mundo",
+    "streamUrl": "https://radio13.servidorderadio.net/8018/stream",
+    "timezone": "America/Montevideo"
+  },
+  "freeSlot": {
+    "title": "Música variada",
+    "host": "Todos los estilos, las 24 horas"
+  },
+  "schedule": [
+    {
+      "start": "06:00",
+      "end": "07:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros sobre deporte, música Variada y Publicidad en Tandas Rotativas cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "07:00",
+      "end": "08:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros Transito, música Variada y Publicidad en Tandas Rotativas cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "08:00",
+      "end": "09:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Café, Amigos y Música",
+      "host": "Mauro Hernándes y Barbie Torres"
+    },
+    {
+      "start": "09:00",
+      "end": "10:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros Beneficios de la música, música Variada y Publicidad en Tandas Rotativas cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "10:00",
+      "end": "11:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "La Mañana de la Radio",
+      "host": "Jesús Galetto"
+    },
+    {
+      "start": "11:00",
+      "end": "13:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Mix Latino",
+      "host": "José Pepe Iglesias"
+    },
+    {
+      "start": "13:00",
+      "end": "14:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros consejos útiles, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "14:00",
+      "end": "15:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros ecología, música Variada y Publicidad en Tantas Rotativas cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "15:00",
+      "end": "16:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros Vidas en Peligro, música Variada y Publicidad en Tandas Rotativas cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "16:00",
+      "end": "17:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros Haciendo Historia, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Marcela Feudal & Auto DJ"
+    },
+    {
+      "start": "17:00",
+      "end": "18:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros Inventos, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "18:00",
+      "end": "19:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros música de películas, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "19:00",
+      "end": "20:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros música flash back ochentoso, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "20:00",
+      "end": "21:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros sintonía de vida, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "21:00",
+      "end": "22:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros salud cardiovascular, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "22:00",
+      "end": "23:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros significados, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "23:00",
+      "end": "00:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Micros tu granito de arena, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
+      "host": "Auto DJ"
+    },
+    {
+      "start": "00:00",
+      "end": "06:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Música Variada",
+      "host": "Auto DJ"
+    }
+  ],
+  "about": {
+    "headline": "Somos Voz y Eco Radio desde Salto, Uruguay, para el mundo.",
+    "text": "Somos una radio con programación variada las 24 horas, con todos los estilos.",
+    "facts": [
+      {
+        "label": "Dirección",
+        "value": "Jesús Galetto"
+      }
+    ]
+  },
+  "theme": {
+    "background": "#101426",
+    "panel": "#181e38",
+    "text": "#eef0f8",
+    "muted": "#a3abc6",
+    "accent": "#ffb23f",
+    "echo": "#58c7e0"
+  }
+}
