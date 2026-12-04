@@ -13,6 +13,19 @@
   },
   "schedule": [
     {
+      "start": "00:00",
+      "end": "06:00",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "title": "Música Variada",
+      "host": "Auto DJ"
+    },
+    {
       "start": "06:00",
       "end": "07:00",
       "days": [
@@ -48,8 +61,8 @@
         4,
         5
       ],
-      "title": "Café, Amigos y Música",
-      "host": "Mauro Hernándes y Barbie Torres"
+      "title": "Micros Beneficios de la música, música Variada y Publicidad en Tandas Rotativas cada Media Hora",
+      "host": "Auto DJ"
     },
     {
       "start": "09:00",
@@ -61,8 +74,8 @@
         4,
         5
       ],
-      "title": "Micros Beneficios de la música, música Variada y Publicidad en Tandas Rotativas cada Media Hora",
-      "host": "Auto DJ"
+      "title": "Café, Amigos y Música",
+      "host": "Mauro Hernándes y Barbie Torres"
     },
     {
       "start": "10:00",
@@ -232,19 +245,6 @@
       ],
       "title": "Micros tu granito de arena, música Variada y Publicidad en Tandas Rotativas Cada Media Hora",
       "host": "Auto DJ"
-    },
-    {
-      "start": "00:00",
-      "end": "06:00",
-      "days": [
-        1,
-        2,
-        3,
-        4,
-        5
-      ],
-      "title": "Música Variada",
-      "host": "Auto DJ"
     }
   ],
   "about": {
@@ -253,7 +253,7 @@
     "facts": [
       {
         "label": "Dirección",
-        "value": "Jesús Galetto"
+        "value": "Jesús Galletto"
       }
     ]
   },
